@@ -1,5 +1,7 @@
 # Terraform Provider for Scalix Cloud
 
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18661/badge)](https://www.bestpractices.dev/projects/18661)
+
 Official Terraform provider for **[Scalix Cloud](https://scalix.world)** — manage ScalixNova PostgreSQL databases, Scalix Run container services, serverless functions, storage buckets, KV stores, and custom domains as code.
 
 ## Usage
